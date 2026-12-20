@@ -24,6 +24,10 @@
 - 2026-12-20 — Telegram-выборка новостей: нужны api_id/api_hash + критерии фильтра
   от пользователя. MAX — не автоматизируется (нет API).
 
+- 2026-12-20 — Папка подключена к GitHub: origin = harconnen-2019/test-video
+  (HTTPS). Auth: fine-grained PAT «test-video» в macOS Keychain через
+  osxkeychain helper; SSH-ключ на GitHub НЕ добавлен.
+
 ## Факты о среде
 
 - 2026-12-20 — macOS arm64: brew, python3 3.9, node 24, rsync, say/Milena.
